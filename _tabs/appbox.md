@@ -6,7 +6,7 @@ order: 2
 
 |-|-|-|
 |-|-|-|
-| [WhaleStack](/app/whale-stack/){:target="_blank"} | [PKI Studio](/app/pki-studio/){:target="_blank"} | |
+| [WhaleStack](/app/whale-stack/){:target="_blank"} | [WHOIS Domain Lookup](/app/whois-lookup/){:target="_blank"} | |
 | [Nöbet Hazırlama Programı (Mazeretli)](/app/nobet/){:target="_blank"} | [Base64 Encoder/Decoder](/app/base64/){:target="_blank"} | |
 | [Live Localhost](/app/live-localhost/){:target="_blank"} | [LPE-v1 Linux Permissions Expert](/app/permissions-expert/){:target="_blank"} | |
 | [Open Diff Checker](/app/open-diff-checker/){:target="_blank"} | [Advanced Text Editor](/app/text-editor/){:target="_blank"} | |
@@ -16,4 +16,4 @@ order: 2
 | [Reverse IP Lookup](/app/reverse-ip/){:target="_blank"} | [Cronjob Planner](/app/cronjob-planner/){:target="_blank"} | |
 | [NetSpeed Test](/app/speed-test/){:target="_blank"} | [Kitty Markdown Editor](/app/kitty-markdown-editor/){:target="_blank"} | |
 | [Subdomain Finder](/app/subdomain-finder/){:target="_blank"} | [Domain IP Analyzer](/app/domain-ip-analyzer/){:target="_blank"} | |
-| [Morse Code Converter](/app/morse/){:target="_blank"} | [WHOIS Domain Lookup](/app/whois-lookup/){:target="_blank"} | |
+| [Morse Code Converter](/app/morse/){:target="_blank"} | | |
